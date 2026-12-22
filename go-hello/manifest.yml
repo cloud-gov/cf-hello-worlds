@@ -4,5 +4,5 @@ applications:
   buildpacks:
   - go_buildpack
   env:
-    GOVERSION: "1.25"
+    GOVERSION: "1.26"
   random-route: true

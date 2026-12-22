@@ -5,10 +5,10 @@
 ## Quickstart
 
 * Edit the `crontab` to do what you want,
-* Download, checksum, and chmod the `supercronic` binary:  
-    `make`
 * Push the app:  
     `cf push`
+
+The app starts via `start.sh`, which downloads `supercronic` and verifies its SHA1 checksum on startup, so the app needs outbound access to github.com. No binary is committed to the repo. To run it elsewhere (linux-amd64), `make` downloads and verifies the same binary.
 
 ## Notes
 
@@ -34,7 +34,7 @@ Apr 18, 2025 @ 14:00:00.237 {"iteration":0,"job.command":"curl -s https://logs-w
 
 ## Maintaining Supercronic
 
-The binary for Supercronic comes from  https://github.com/aptible/supercronic/releases, and you should check the periodically for updates.
+The binary for Supercronic comes from  https://github.com/aptible/supercronic/releases, and you should check the periodically for updates. When bumping the version, update the URL and SHA1 in both `start.sh` and the `Makefile`.
 
 ## Running Scheduled Tasks on Cloud Foundry
 

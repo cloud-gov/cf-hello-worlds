@@ -6,5 +6,5 @@ applications:
   health-check-type: process
   buildpacks:
       - binary_buildpack
-  command:  ./supercronic -passthrough-logs -json ./crontab 2>&1
+  command: bash ./start.sh
 
